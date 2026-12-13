@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "학위논문 및 논문 1:1 상담 예약",
+  title: "이동규 교수님 1:1 논문 상담 예약",
   description:
-    "12월 19일, 20일, 26일, 27일, 30일 저녁 8시~10시 교수님 1:1 논문 상담 예약 시스템",
+    "12월 19일, 20일, 26일, 27일, 30일 저녁 8시 이후 이동규 교수님 1:1 논문 상담 예약 시스템",
 };
 
 export default function RootLayout({

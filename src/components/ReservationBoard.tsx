@@ -103,7 +103,7 @@ export default function ReservationBoard() {
                 12월 학위논문 및 논문 상담
               </span>
               <h1 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                교수님 1:1 상담 시간 예약
+                이동규 교수님 1:1 상담 시간 예약
               </h1>
               <p className="text-xs sm:text-sm text-slate-500 mt-1 break-keep">
                 저녁 8시 이후 1:1 상담 · 희망 시간대를 눌러 예약하세요.
